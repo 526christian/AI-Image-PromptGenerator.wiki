@@ -2,44 +2,44 @@ At the time of writing, the `dicts.py` containing all of the words for the scrip
 
 The default structure is as follows:
 
-Adjectives
-    VisAdjs
-    ObjAdjs
-    CharAdjs
-    Colors
-Subjects
-    Characters
-        Chars
-        CharObjs
-    Creatures
-        LandCreas
-        AirCreas
-        SeaCreas
-    Vehicles
-        LandVehicles
-        AirVehicles
-        SeaVehicles
-        SpaceVehicles
-Settings
-    CharSets
-    CreaSets
-        LandCreaSets
-        AirCreaSets
-        SeaCreaSets
-    ObjectSets
-        LandObjSets
-        SeaObjSets
-        AirObjSets
-        SpaceObjSets
-    AllSets
-    Relations
-        LandRels
-        AirCreaRels
-        AirObjRels
-        SpaceObjRels
-VisualModifiers
-    Styles
-    Qualities
+*Adjectives
+**VisAdjs
+**ObjAdjs
+**CharAdjs
+**Colors
+*Subjects
+**Characters
+***Chars
+***CharObjs
+**Creatures
+***LandCreas
+***AirCreas
+***SeaCreas
+**Vehicles
+***LandVehicles
+***AirVehicles
+***SeaVehicles
+***SpaceVehicles
+*Settings
+**CharSets
+**CreaSets
+***LandCreaSets
+***AirCreaSets
+***SeaCreaSets
+**ObjectSets
+***LandObjSets
+***SeaObjSets
+***AirObjSets
+***SpaceObjSets
+**AllSets
+**Relations
+***LandRels
+***AirCreaRels
+***AirObjRels
+***SpaceObjRels
+*VisualModifiers
+**Styles
+**Qualities
 
 Any one of these can be placed in [brackets] in your template input to replace with a random selection, including categories and sub-categories like [Relations], which will return a value from any randomly-selected list. 
 
