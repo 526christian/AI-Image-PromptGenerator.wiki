@@ -1,6 +1,6 @@
 A collection of other fun templates that are fun to use, but might might be too specific for the repo's files. Others always welcome in the [Discussions](https://github.com/526christian/AI-Image-PromptGenerator/discussions).
 
-###Colorful abstract paint portraits (InvokeAI syntax)
+### Colorful abstract paint portraits (InvokeAI syntax)
 
 `("[CharAdjs] [Chars], [listadj], splatter paint style, vivid colors, glitch art, linocut, thick lines, [listqual]","abstract colors").blend(1,0.15)`
 
