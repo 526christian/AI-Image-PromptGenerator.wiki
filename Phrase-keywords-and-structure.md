@@ -20,28 +20,30 @@ Here is the full list of default keywords:
     * Vehicles
         * LandVehicles
         * AirVehicles
-        * SeaVehicles
+        * SeaVehicles *
         * SpaceVehicles
 * Settings
     * CharSets
     * CreaSets
         * LandCreaSets
         * AirCreaSets
-        * SeaCreaSets
+        * SeaCreaSets *
     * ObjSets
         * LandObjSets
         * SeaObjSets
         * AirObjSets
         * SpaceObjSets
     * AllSets
-    * Relations
-        * LandRels
-        * AirCreaRels
-        * AirObjRels
-        * SpaceObjRels
+* Relations
+    * LandRels
+    * AirCreaRels
+    * AirObjRels
+    * SpaceObjRels
 * VisualModifiers
     * Styles
     * Qualities
+
+*Sea creature and vehicle settings have the relations embedded in the phrases, so there is no Sea relation list unless you add your own.
 
 Meanwhile, the special keywords [listadj], [liststy], and [listqual] will pull multiple random phrases from the [VisAdjs], [Styles], and [Qualities] lists. Special keywords are defined near the top of `promptgen.py`. You can change what list they reference by simply changing the structure within the prompts dictionary that they reference:
 
